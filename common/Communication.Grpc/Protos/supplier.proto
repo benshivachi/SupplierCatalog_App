@@ -1,0 +1,34 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "Communication.Grpc.Protos.SupplierService";
+
+package supplier;
+
+service SupplierService {
+  rpc GetSuppliers (GetSuppliersRequest) returns (GetSuppliersResponse);
+  rpc GetSupplierById (GetSupplierByIdRequest) returns (SupplierItem);
+  rpc CreateSupplier (CreateSupplierRequest) returns (SupplierItem);
+}
+
+message GetSuppliersRequest {}
+
+message GetSuppliersResponse {
+  repeated SupplierItem suppliers = 1;
+}
+
+message GetSupplierByIdRequest {
+  int32 id = 1;
+}
+
+message CreateSupplierRequest {
+  string name = 1;
+  string contact = 2;
+  string country = 3;
+}
+
+message SupplierItem {
+  int32 id = 1;
+  string name = 2;
+  string contact = 3;
+  string country = 4;
+}

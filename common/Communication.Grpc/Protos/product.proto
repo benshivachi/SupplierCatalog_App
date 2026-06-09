@@ -1,0 +1,34 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "Communication.Grpc.Protos.ProductService";
+
+package product;
+
+service ProductService {
+  rpc GetProducts (GetProductsRequest) returns (GetProductsResponse);
+  rpc GetProductById (GetProductByIdRequest) returns (ProductItem);
+  rpc CreateProduct (CreateProductRequest) returns (ProductItem);
+}
+
+message GetProductsRequest {}
+
+message GetProductsResponse {
+  repeated ProductItem products = 1;
+}
+
+message GetProductByIdRequest {
+  int32 id = 1;
+}
+
+message CreateProductRequest {
+  string name = 1;
+  double price = 2;
+  string category = 3;
+}
+
+message ProductItem {
+  int32 id = 1;
+  string name = 2;
+  double price = 3;
+  string category = 4;
+}

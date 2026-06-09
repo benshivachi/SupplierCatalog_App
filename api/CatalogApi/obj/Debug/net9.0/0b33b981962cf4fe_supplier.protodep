@@ -1,0 +1,2 @@
+obj\Debug\net9.0/Supplier.cs \
+obj\Debug\net9.0/SupplierGrpc.cs: ../../common/Communication.Grpc/Protos/supplier.proto

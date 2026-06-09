@@ -1,0 +1,12 @@
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.csproj.AssemblyReference.cache
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\bin\Debug\net8.0\Communication.Grpc.deps.json
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\bin\Debug\net8.0\Communication.Grpc.dll
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\bin\Debug\net8.0\Communication.Grpc.pdb
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.AssemblyInfoInputs.cache
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.AssemblyInfo.cs
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.csproj.CoreCompileInputs.cache
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.dll
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\refint\Communication.Grpc.dll
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\Communication.Grpc.pdb
+C:\Users\Renter\Development\Training\SupplierCatalog_App\common\Communication.Grpc\obj\Debug\net8.0\ref\Communication.Grpc.dll
